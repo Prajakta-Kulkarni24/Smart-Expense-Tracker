@@ -1,0 +1,83 @@
+.savings-dashboard{
+    margin-left:260px;
+    padding:30px;
+    min-height:100vh;
+    background:#f8fafc;
+}
+
+.savings-title{
+    font-size:32px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+.savings-input-card,
+.savings-progress-card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.savings-input-card:hover,
+.savings-progress-card:hover,
+.savings-summary-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.savings-input-card .card-body,
+.savings-progress-card .card-body{
+    padding:30px;
+}
+
+.savings-summary-card{
+    border:none;
+    border-radius:20px;
+    color:#fff;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.savings-summary-card .card-body{
+    padding:30px;
+}
+
+.saving-icon{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.bg-goal{
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+}
+
+.bg-saved{
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+}
+
+.bg-progress{
+    background:linear-gradient(135deg,#f59e0b,#fbbf24);
+}
+
+.progress{
+    height:30px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    font-weight:600;
+}
+
+.form-control{
+    height:50px;
+    border-radius:12px;
+}
+
+.btn{
+    height:48px;
+    border-radius:12px;
+    font-weight:600;
+}

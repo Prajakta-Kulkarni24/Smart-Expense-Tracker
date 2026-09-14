@@ -1,0 +1,70 @@
+.register-page{
+    min-height:100vh;
+    background:#f8fafc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.register-card{
+    width:100%;
+    max-width:450px;
+    background:#fff;
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.register-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.register-card .card-body{
+    padding:40px;
+}
+
+.register-logo{
+    font-size:55px;
+}
+
+.register-title{
+    font-size:30px;
+    font-weight:700;
+    color:#1e293b;
+}
+
+.register-subtitle{
+    color:#64748b;
+    margin-bottom:30px;
+}
+
+.form-label{
+    font-weight:600;
+    color:#334155;
+}
+
+.form-control{
+    height:50px;
+    border-radius:12px;
+}
+
+.register-btn{
+    height:50px;
+    border-radius:12px;
+    font-size:16px;
+    font-weight:600;
+}
+
+.login-link{
+    text-align:center;
+    margin-top:20px;
+    color:#64748b;
+}
+
+.login-link a{
+    text-decoration:none;
+    font-weight:600;
+}

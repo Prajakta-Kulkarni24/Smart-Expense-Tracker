@@ -1,0 +1,70 @@
+.income-dashboard{
+    margin-left:260px;
+    padding:30px;
+    min-height:100vh;
+    background:#f8fafc;
+}
+
+.income-title{
+    font-size:32px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+.income-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.income-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.income-card .card-body{
+    padding:30px;
+}
+
+.income-card h5{
+    font-size:18px;
+    opacity:.9;
+    margin-bottom:15px;
+}
+
+.income-card h2{
+    font-size:34px;
+    font-weight:700;
+}
+
+.income-chart-card{
+    margin-top:35px;
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    padding:25px;
+}
+
+.income-chart-card h4{
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:25px;
+}
+
+.bg-income{
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+    color:white;
+}
+
+.bg-expense{
+    background:linear-gradient(135deg,#dc2626,#ef4444);
+    color:white;
+}
+
+.bg-balance{
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+    color:white;
+}

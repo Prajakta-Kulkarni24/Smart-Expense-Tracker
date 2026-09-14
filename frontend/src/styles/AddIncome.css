@@ -1,0 +1,55 @@
+.add-income-dashboard{
+    margin-left:260px;
+    padding:30px;
+    min-height:100vh;
+    background:#f8fafc;
+}
+
+.add-income-title{
+    font-size:32px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+.add-income-card{
+    max-width:700px;
+    margin:auto;
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.add-income-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.add-income-card .card-body{
+    padding:35px;
+}
+
+.form-label{
+    font-weight:600;
+    color:#334155;
+    margin-bottom:8px;
+}
+
+.form-control,
+.form-select{
+    height:50px;
+    border-radius:12px;
+}
+
+textarea.form-control{
+    height:auto;
+    resize:none;
+}
+
+.btn{
+    height:50px;
+    border-radius:12px;
+    font-weight:600;
+    font-size:16px;
+}

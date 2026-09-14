@@ -1,0 +1,124 @@
+.budget-dashboard{
+    margin-left:260px;
+    padding:30px;
+    min-height:100vh;
+    background:#f8fafc;
+}
+
+.budget-title{
+    font-size:32px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+/* Budget Input Card */
+
+.budget-card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    margin-bottom:30px;
+    transition:.3s;
+}
+
+.budget-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.budget-card .card-body{
+    padding:30px;
+}
+
+/* Summary Cards */
+
+.budget-summary-card{
+    border:none;
+    border-radius:20px;
+    color:white;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.budget-summary-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.budget-summary-card .card-body{
+    padding:30px;
+}
+
+.budget-summary-card h5{
+    font-size:18px;
+    margin-top:12px;
+    margin-bottom:10px;
+    opacity:.95;
+}
+
+.budget-summary-card h2{
+    font-size:32px;
+    font-weight:700;
+}
+
+/* Icons */
+
+.budget-icon{
+    font-size:42px;
+}
+
+/* Gradient Backgrounds */
+
+.bg-budget{
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+}
+
+.bg-spent{
+    background:linear-gradient(135deg,#ef4444,#dc2626);
+}
+
+.bg-remaining{
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+}
+
+/* Progress Card */
+
+.budget-progress-card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.budget-progress-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.budget-progress-card .card-body{
+    padding:30px;
+}
+
+.progress{
+    border-radius:20px;
+    overflow:hidden;
+    background:#e5e7eb;
+}
+
+.progress-bar{
+    font-size:15px;
+    font-weight:600;
+}
+
+.form-control{
+    border-radius:12px;
+    height:50px;
+}
+
+.btn{
+    border-radius:12px;
+    font-weight:600;
+    height:48px;
+}

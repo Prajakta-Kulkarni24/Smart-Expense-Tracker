@@ -1,0 +1,64 @@
+.income-history-dashboard{
+    margin-left:260px;
+    padding:30px;
+    min-height:100vh;
+    background:#f8fafc;
+}
+
+.income-history-title{
+    font-size:32px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+.income-history-card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.income-history-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.income-history-card .card-body{
+    padding:30px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead{
+    background:#2563eb;
+    color:#fff;
+}
+
+.table thead th{
+    border:none;
+    padding:16px;
+    font-weight:600;
+}
+
+.table tbody td{
+    padding:16px;
+    vertical-align:middle;
+}
+
+.table tbody tr:hover{
+    background:#f1f5f9;
+}
+
+.badge{
+    font-size:13px;
+    padding:8px 12px;
+    border-radius:10px;
+}
+
+.btn{
+    border-radius:10px;
+    font-weight:600;
+}

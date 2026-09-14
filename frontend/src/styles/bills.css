@@ -1,0 +1,62 @@
+.bills-dashboard{
+    margin-left:260px;
+    padding:30px;
+    min-height:100vh;
+    background:#f8fafc;
+}
+
+.bills-title{
+    font-size:32px;
+    font-weight:700;
+    color:#1e293b;
+    margin-bottom:30px;
+}
+
+.bill-input-card,
+.bills-table-card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.bill-input-card:hover,
+.bills-table-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.bill-input-card .card-body,
+.bills-table-card .card-body{
+    padding:30px;
+}
+
+.form-control{
+    height:50px;
+    border-radius:12px;
+}
+
+.btn{
+    border-radius:12px;
+    font-weight:600;
+}
+
+.table thead{
+    background:#2563eb;
+    color:white;
+}
+
+.table thead th{
+    padding:15px;
+    border:none;
+}
+
+.table tbody tr:hover{
+    background:#f1f5f9;
+}
+
+.badge{
+    font-size:14px;
+    padding:8px 12px;
+    border-radius:10px;
+}
