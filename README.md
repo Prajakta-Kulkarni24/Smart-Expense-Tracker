@@ -63,6 +63,7 @@ Smart-Expense-Tracker/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
 
 ## Installation and Setup
 
